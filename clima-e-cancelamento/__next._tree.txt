@@ -1,0 +1,7 @@
+:HL["/_next/static/chunks/3g5mi7fkkf91n.css","style"]
+:HL["/_next/static/media/363d72056bb03231-s.p.0a2480i8-ibs2.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/cb4b92673aedbbad-s.p.0-95eo-012xnf.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"clima-e-cancelamento","h":64,"c":"$Q2"}]]
+0:{"b":"9hJ8lQFGQgP0x2ioYkc2M","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
